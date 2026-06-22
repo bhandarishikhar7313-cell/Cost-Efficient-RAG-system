@@ -141,7 +141,7 @@ I could not find the answer in the provided documents.
 | API             | FastAPI                   |
 | Vector Store    | ChromaDB                  |
 | Embedding Model | all-MiniLM-L6-v2          |
-| LLM             | Gemini 2.5 Flash          |
+| LLM             | Gemini 2.5 Flash lite     |
 | Chunking        | LangChain                 |
 | Server          | Uvicorn                   |
 | Evaluation      | Custom Evaluation Harness |
